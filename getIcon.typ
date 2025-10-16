@@ -1,4 +1,4 @@
-#let icon(icon) = {
+#let getIcon(icon) = {
   text(
     font: "Lato",
     size: 2.5em,

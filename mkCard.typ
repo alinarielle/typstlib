@@ -61,7 +61,7 @@
         #set par(justify: true)
         #text(11pt)[#desc]
       ],
-      if tags == none and src == none {} else {
+  tags == none and src == none {} else {
         grid.cell(
           x: 1,
           y: 0,
